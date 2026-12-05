@@ -1,10 +1,10 @@
 {
   "channelId": "UCiwhkT-ZkNQlmupN7jduBUA",
-  "subscriberCountLabel": "29,1 mil",
-  "subscriberCountPublic": 29100,
+  "subscriberCountLabel": "29 mil",
+  "subscriberCountPublic": 29000,
   "subscriberCountIsRounded": true,
-  "totalViews": 22268945,
+  "totalViews": 22269528,
   "videoCount": 777,
-  "checkedAt": "2026-12-05T08:13:31.847Z",
+  "checkedAt": "2026-12-05T20:47:21.388Z",
   "source": "YouTube Data API v3 channels.list; subscriberCount arredondado pela plataforma"
 }
